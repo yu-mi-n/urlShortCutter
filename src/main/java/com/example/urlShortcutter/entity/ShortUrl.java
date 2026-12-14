@@ -30,7 +30,7 @@ public class ShortUrl {
     private long id;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "user_id", nullable = false, foreignKey = @ForeignKey(name = "fk_short_urls_user"))
+    @JoinColumn(name = "user_id", nullable = false, foreignKey = @ForeignKey(name = "fk_user"))
     @OnDelete(action = OnDeleteAction.CASCADE)
     private User user;
 
