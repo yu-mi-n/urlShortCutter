@@ -47,4 +47,27 @@ public class ShortUrl {
     @Column(name = "created_at", nullable = false, updatable = false)
     private LocalDateTime createdAt;
 
+    public long getId() {
+        return id;
+    }
+
+    public User getUser() {
+        return user;
+    }
+
+    public String getSlug() {
+        return slug;
+    }
+
+    public String getOriginalUrl() {
+        return originalUrl;
+    }
+
+    public long getCountToClick() {
+        return countToClick;
+    }
+
+    public LocalDateTime getCreatedAt() {
+        return createdAt;
+    }
 }
