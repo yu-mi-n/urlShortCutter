@@ -14,7 +14,7 @@ public interface ShortUrlRepository extends JpaRepository<ShortUrl, Long> {
 
     List<ShortUrl> findByGithubIdOrderByCreatedAtDesc(long githubId);
 
-    Optional<ShortUrl> findByGithubIdAndSlug(long githubId, String slug);
+    Optional<ShortUrl> findByUser_GithubIdAndSlug(long githubId, String slug);
 
     Optional<ShortUrl> findByIdAndUser_GithubId(long id, long githubId);
 
